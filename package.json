@@ -108,7 +108,7 @@
     "jiti": "^2.7.0",
     "prettier": "^3.9.6",
     "react": "19.2.3",
-    "react-native": "0.87.0",
+    "react-native": "0.87.1",
     "react-native-windows": "0.84.0",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.70.0",
