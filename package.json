@@ -109,7 +109,7 @@
     "prettier": "^3.10.2",
     "react": "19.2.3",
     "react-native": "0.87.0",
-    "react-native-windows": "0.84.0",
+    "react-native-windows": "0.85.2",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.74.0",
     "vitest": "^5.1.2"
